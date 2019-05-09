@@ -28,8 +28,8 @@
     L - 对象类型 如：Ljava/lang/Stirng;
 
 
-7.对于数组类型来说，每一个维度使用的一个前置的[来表示，如int[] 被记录为[I,String[][]被记录为[[Ljava/lang/String;
+* 7.对于数组类型来说，每一个维度使用的一个前置的[来表示，如int[] 被记录为[I,String[][]被记录为[[Ljava/lang/String;
 
-8.用描述符描述方法的时候，安照先参数列表，后返回值的顺序来描述的。参数列表安照参数的严格顺序放在一组()之内，如方法
-    String getRealnamebyIdAndNickname(int id,String name)的描述符为 (I,Ljava/lang/Stirng;) Ljava/lang/String;
+* 8.用描述符描述方法的时候，安照先参数列表，后返回值的顺序来描述的。参数列表安照参数的严格顺序放在一组()之内，如方法
+*    String getRealnamebyIdAndNickname(int id,String name)的描述符为 (I,Ljava/lang/Stirng;) Ljava/lang/String;
 
