@@ -19,7 +19,7 @@
  * 「不引用任何一个常量池」的含义，根本原因在于索引为0也是一个常量（保留常量），只不过它不位于常量表中，这个常量就对于null值，
  * 所以，常量池的索引从1开始而非0开始。
 
-参考：[参考](https://github.com/never123450/JVM/blob/master/src/main/java/byteCode/MyTest1.java)
+参考：[代码](https://github.com/never123450/JVM/blob/master/src/main/java/byteCode/MyTest1.java)
 
 在JVM规范中，每个变量/字段都有描述信息，描述信息主要的作用是描述字段的数据类型、方法的参数列表（包括数量、类型与顺序）与
     返回值，根据描述符规则，基本数据类型和代表无返回值的void类型都用一个大写字符来表示，而对象类型则使用字符L加对象的全限定
